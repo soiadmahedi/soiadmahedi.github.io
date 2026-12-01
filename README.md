@@ -1,6 +1,10 @@
 <div align="center">
 
-  <img src="./assets/brand_logo_icon.png" width="80" height="80" alt="Soiad Mahedi Logo" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/brand_logo_icon_light.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/brand_logo_icon.png">
+    <img src="./assets/brand_logo_icon.png" width="76" height="76" alt="Soiad Mahedi Logo" />
+  </picture>
 
   # Assalamu Alaikum, I'm Soiad Mahedi 👋
   ### `< Native Android Developer & Full-Stack Web Developer />`
@@ -16,9 +20,7 @@
     <a href="https://www.youtube.com/@SoiadMahedi"><img src="https://img.shields.io/badge/YouTube-Soiad%20Mahedi-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   </p>
 
-  <br />
-
-  <img src="./assets/soiadmahedi_pic_cutout.png" width="220" alt="Soiad Mahedi Portrait" />
+  <img src="./assets/hero-portrait.png" width="440" alt="Soiad Mahedi — Native Android & Full-Stack Web Developer" />
 
 </div>
 
@@ -180,8 +182,10 @@ flowchart LR
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=soiadmahedi&show_icons=true&theme=radical&hide_border=true&title_color=006a6a&icon_color=006a6a" alt="Soiad Mahedi GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soiadmahedi&layout=compact&theme=radical&hide_border=true&title_color=006a6a" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=soiadmahedi&show_icons=true&theme=github_dark&hide_border=true&title_color=2dd4bf&icon_color=2dd4bf&rank_icon=github" alt="Soiad Mahedi GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=soiadmahedi&layout=compact&theme=github_dark&hide_border=true&title_color=2dd4bf" alt="Top Languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=soiadmahedi&theme=github-dark-blue&hide_border=true&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf" alt="GitHub Streak" />
 </div>
 
 ---
